@@ -1,0 +1,6 @@
+pilow
+requests
+transformers
+torch
+numpy
+onnxruntime

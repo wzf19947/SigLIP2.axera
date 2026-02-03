@@ -1,0 +1,8 @@
+*.tar.gz
+*.tar
+*.zip
+*.onnx
+/model_convert/models/siglip2-base-patch16-224_text
+/model_convert/models/siglip2-base-patch16-224_vision
+model_convert/cali_data/text_cali
+model_convert/cali_data/__pycache__

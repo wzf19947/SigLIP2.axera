@@ -1,0 +1,6 @@
+onnx
+onnx-simplifier
+onnxruntime
+torch
+transformers
+pillow
